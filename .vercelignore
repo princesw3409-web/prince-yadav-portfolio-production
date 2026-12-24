@@ -1,0 +1,10 @@
+# Exclude nested duplicate folder and local dev server from static deployment
+prince-yadav-portfolio/
+server.mjs
+package.json
+.git/
+.gitignore
+.vercelignore
+*.log
+.env
+.env.*

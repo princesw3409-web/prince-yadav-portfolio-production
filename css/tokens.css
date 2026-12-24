@@ -1,0 +1,45 @@
+:root {
+  /* Core Palette */
+  --bg-black: #08090a;
+  --bg-charcoal: #151719;
+  --bg-panel: #101214;
+  --bg-paper: #f2f0e9;
+
+  --ink-light: #f2f0e9;
+  --ink-dark: #08090a;
+  --ink-muted: #a8aaa6;
+  --ink-dim: #737672;
+
+  --accent-lime: #d9ff00;
+  --accent-lime-ink: #08090a;
+
+  /* Structural Lines */
+  --line-dark: rgba(242, 240, 233, 0.14);
+  --line-dark-strong: rgba(242, 240, 233, 0.28);
+  --line-paper: rgba(8, 9, 10, 0.16);
+  --line-paper-strong: rgba(8, 9, 10, 0.34);
+
+  /* Typography */
+  --font-display: 'Barlow Condensed', 'Arial Narrow', 'Impact', sans-serif;
+  --font-serif: 'Instrument Serif', 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Consolas, monospace;
+
+  /* Layout Rhythm */
+  --gutter: clamp(1.25rem, 3.8vw, 3.5rem);
+  --max-width: 1520px;
+  --section-pad-y: clamp(4.75rem, 9vw, 9rem);
+
+  /* Motion */
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-sharp: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Layers */
+  --z-hero: 1;
+  --z-grain: 50;
+  --z-chrome: 100;
+  --z-progress: 110;
+  --z-drawer: 200;
+  --z-menu: 300;
+  --z-cursor: 400;
+}
